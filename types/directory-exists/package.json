@@ -1,0 +1,17 @@
+{
+    "private": true,
+    "name": "@types/directory-exists",
+    "version": "2.0.1",
+    "projects": [
+        "https://github.com/timmydoza/directory-exists#readme"
+    ],
+    "devDependencies": {
+        "@types/directory-exists": "workspace:."
+    },
+    "owners": [
+        {
+            "name": "Bradley Hodges",
+            "githubUsername": "bradleyhodges"
+        }
+    ]
+}
